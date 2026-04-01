@@ -1,0 +1,197 @@
+{
+  "version": "2.0",
+  "metadata": {
+    "apiVersion": "2016-11-15",
+    "endpointPrefix": "ec2",
+    "protocol": "ec2",
+    "serviceFullName": "Amazon Elastic Compute Cloud",
+    "serviceId": "EC2",
+    "signatureVersion": "v4",
+    "xmlNamespace": "http://ec2.amazonaws.com/doc/2016-11-15/"
+  },
+  "operations": {
+    "DescribeInstances": {
+      "name": "DescribeInstances",
+      "http": {
+        "method": "POST",
+        "requestUri": "/"
+      },
+      "input": {
+        "shape": "DescribeInstancesRequest"
+      },
+      "output": {
+        "shape": "DescribeInstancesResult"
+      },
+      "errors": []
+    },
+    "DescribeRegions": {
+      "name": "DescribeRegions",
+      "http": {
+        "method": "POST",
+        "requestUri": "/"
+      },
+      "input": {
+        "shape": "DescribeRegionsRequest"
+      },
+      "output": {
+        "shape": "DescribeRegionsResult"
+      },
+      "errors": []
+    }
+  },
+  "shapes": {
+    "DescribeInstancesRequest": {
+      "type": "structure",
+      "members": {
+        "InstanceIds": {
+          "shape": "InstanceIdStringList"
+        },
+        "Filters": {
+          "shape": "FilterList"
+        },
+        "MaxResults": {
+          "shape": "Integer"
+        },
+        "NextToken": {
+          "shape": "String"
+        }
+      }
+    },
+    "DescribeInstancesResult": {
+      "type": "structure",
+      "members": {
+        "Reservations": {
+          "shape": "ReservationList"
+        },
+        "NextToken": {
+          "shape": "String"
+        }
+      }
+    },
+    "DescribeRegionsRequest": {
+      "type": "structure",
+      "members": {
+        "RegionNames": {
+          "shape": "RegionNameStringList"
+        },
+        "Filters": {
+          "shape": "FilterList"
+        }
+      }
+    },
+    "DescribeRegionsResult": {
+      "type": "structure",
+      "members": {
+        "Regions": {
+          "shape": "RegionList"
+        }
+      }
+    },
+    "InstanceIdStringList": {
+      "type": "list",
+      "member": {
+        "shape": "String"
+      }
+    },
+    "FilterList": {
+      "type": "list",
+      "member": {
+        "shape": "Filter"
+      }
+    },
+    "ReservationList": {
+      "type": "list",
+      "member": {
+        "shape": "Reservation"
+      }
+    },
+    "RegionNameStringList": {
+      "type": "list",
+      "member": {
+        "shape": "String"
+      }
+    },
+    "RegionList": {
+      "type": "list",
+      "member": {
+        "shape": "Region"
+      }
+    },
+    "Filter": {
+      "type": "structure",
+      "members": {
+        "Name": {
+          "shape": "String"
+        },
+        "Values": {
+          "shape": "ValueStringList"
+        }
+      }
+    },
+    "Reservation": {
+      "type": "structure",
+      "members": {
+        "ReservationId": {
+          "shape": "String"
+        },
+        "Instances": {
+          "shape": "InstanceList"
+        }
+      }
+    },
+    "Region": {
+      "type": "structure",
+      "members": {
+        "RegionName": {
+          "shape": "String"
+        },
+        "Endpoint": {
+          "shape": "String"
+        }
+      }
+    },
+    "ValueStringList": {
+      "type": "list",
+      "member": {
+        "shape": "String"
+      }
+    },
+    "InstanceList": {
+      "type": "list",
+      "member": {
+        "shape": "Instance"
+      }
+    },
+    "Instance": {
+      "type": "structure",
+      "members": {
+        "InstanceId": {
+          "shape": "String"
+        },
+        "InstanceType": {
+          "shape": "String"
+        },
+        "State": {
+          "shape": "InstanceState"
+        }
+      }
+    },
+    "InstanceState": {
+      "type": "structure",
+      "members": {
+        "Name": {
+          "shape": "String"
+        },
+        "Code": {
+          "shape": "Integer"
+        }
+      }
+    },
+    "String": {
+      "type": "string"
+    },
+    "Integer": {
+      "type": "integer"
+    }
+  }
+}

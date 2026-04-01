@@ -1,0 +1,68 @@
+{
+  "DBInstances": [
+    {
+      "DBInstanceIdentifier": "mydb-instance-1",
+      "DBInstanceClass": "db.t3.micro",
+      "Engine": "mysql",
+      "DBInstanceStatus": "available",
+      "AllocatedStorage": 20,
+      "StorageType": "gp2",
+      "EngineVersion": "8.0.35",
+      "MasterUsername": "admin",
+      "Endpoint": {
+        "Address": "mydb-instance-1.123456789012.us-east-1.rds.amazonaws.com",
+        "Port": 3306
+      },
+      "BackupRetentionPeriod": 7,
+      "MultiAZ": false,
+      "PubliclyAccessible": false,
+      "StorageEncrypted": true,
+      "VpcSecurityGroups": [
+        {
+          "VpcSecurityGroupId": "sg-12345678",
+          "Status": "active"
+        }
+      ],
+      "DBSubnetGroup": {
+        "DBSubnetGroupName": "default",
+        "VpcId": "vpc-12345678"
+      },
+      "AvailabilityZone": "us-east-1a",
+      "PreferredBackupWindow": "03:00-04:00",
+      "PreferredMaintenanceWindow": "sun:04:00-sun:05:00",
+      "DBInstanceArn": "arn:aws:rds:us-east-1:123456789012:db:mydb-instance-1"
+    },
+    {
+      "DBInstanceIdentifier": "mydb-instance-2",
+      "DBInstanceClass": "db.t3.small",
+      "Engine": "postgres",
+      "DBInstanceStatus": "available",
+      "AllocatedStorage": 100,
+      "StorageType": "gp3",
+      "EngineVersion": "15.4",
+      "MasterUsername": "postgres",
+      "Endpoint": {
+        "Address": "mydb-instance-2.123456789012.us-east-1.rds.amazonaws.com",
+        "Port": 5432
+      },
+      "BackupRetentionPeriod": 30,
+      "MultiAZ": true,
+      "PubliclyAccessible": false,
+      "StorageEncrypted": true,
+      "VpcSecurityGroups": [
+        {
+          "VpcSecurityGroupId": "sg-87654321",
+          "Status": "active"
+        }
+      ],
+      "DBSubnetGroup": {
+        "DBSubnetGroupName": "production",
+        "VpcId": "vpc-87654321"
+      },
+      "AvailabilityZone": "us-east-1b",
+      "PreferredBackupWindow": "02:00-03:00",
+      "PreferredMaintenanceWindow": "sat:03:00-sat:04:00",
+      "DBInstanceArn": "arn:aws:rds:us-east-1:123456789012:db:mydb-instance-2"
+    }
+  ]
+}

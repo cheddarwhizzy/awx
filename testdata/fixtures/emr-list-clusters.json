@@ -1,0 +1,91 @@
+{
+  "Clusters": [
+    {
+      "Id": "j-1234567890ABCDEF",
+      "Name": "My EMR Cluster",
+      "Status": {
+        "State": "WAITING",
+        "StateChangeReason": {
+          "Code": "USER_REQUEST",
+          "Message": "User requested cluster"
+        },
+        "Timeline": {
+          "CreationDateTime": "2023-01-15T10:30:00.000Z",
+          "ReadyDateTime": "2023-01-15T10:35:00.000Z"
+        }
+      },
+      "NormalizedInstanceHours": 0,
+      "ClusterArn": "arn:aws:elasticmapreduce:us-east-1:123456789012:cluster/j-1234567890ABCDEF",
+      "Tags": [
+        {
+          "Key": "Environment",
+          "Value": "Production"
+        },
+        {
+          "Key": "Project",
+          "Value": "Data Processing"
+        }
+      ],
+      "ServiceRole": "EMR_DefaultRole",
+      "LogUri": "s3://my-emr-logs/",
+      "ReleaseLabel": "emr-6.15.0",
+      "Applications": [
+        {
+          "Name": "Hadoop",
+          "Version": "3.3.3"
+        },
+        {
+          "Name": "Spark",
+          "Version": "3.4.1"
+        }
+      ],
+      "Configurations": [],
+      "AutoTerminate": false,
+      "TerminationProtected": false,
+      "VisibleToAllUsers": true,
+      "EbsRootVolumeSize": 10,
+      "EbsRootVolumeType": "gp2",
+      "EbsRootVolumeIops": 100,
+      "EbsRootVolumeThroughput": 125,
+      "MasterPublicDnsName": "ec2-1-2-3-4.compute-1.amazonaws.com",
+      "MasterPublicIpAddress": "1.2.3.4",
+      "MasterInstanceId": "i-1234567890abcdef0",
+      "MasterInstanceType": "m5.xlarge",
+      "MasterInstanceGroupId": "ig-1234567890abcdef0",
+      "MasterInstanceGroupName": "Master",
+      "MasterInstanceGroupInstanceType": "m5.xlarge",
+      "MasterInstanceGroupInstanceCount": 1,
+      "MasterInstanceGroupInstanceRequestCount": 1,
+      "MasterInstanceGroupInstanceRunningCount": 1,
+      "MasterInstanceGroupInstanceRequestedCount": 1,
+      "MasterInstanceGroupInstanceProvisionedCount": 1,
+      "MasterInstanceGroupInstanceFulfilledCount": 1,
+      "MasterInstanceGroupInstancePendingCount": 0,
+      "MasterInstanceGroupInstanceBidPrice": "0.10",
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPrice": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsString": "10.0",
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsNumber": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsDecimal": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsFloat": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsDouble": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsLong": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsInt": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsShort": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsByte": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsChar": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsBoolean": true,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsString": "10.0",
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsNumber": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsDecimal": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsFloat": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsDouble": 10.0,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsLong": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsInt": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsShort": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsByte": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsChar": 10,
+      "MasterInstanceGroupInstanceBidPriceAsPercentageOfOnDemandPriceAsBoolean": true
+    }
+  ],
+  "Marker": null
+}

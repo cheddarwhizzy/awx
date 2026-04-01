@@ -1,0 +1,48 @@
+{
+  "Reservations": [
+    {
+      "Instances": [
+        {
+          "InstanceId": "i-1234567890abcdef0",
+          "InstanceType": "t3.micro",
+          "State": {
+            "Name": "running"
+          },
+          "PublicIpAddress": "203.0.113.12",
+          "PrivateIpAddress": "10.0.1.100",
+          "LaunchTime": "2024-01-15T10:30:00.000Z",
+          "Tags": [
+            {
+              "Key": "Name",
+              "Value": "test-instance"
+            },
+            {
+              "Key": "Environment",
+              "Value": "development"
+            }
+          ]
+        },
+        {
+          "InstanceId": "i-0987654321fedcba0",
+          "InstanceType": "t3.small",
+          "State": {
+            "Name": "stopped"
+          },
+          "PublicIpAddress": null,
+          "PrivateIpAddress": "10.0.1.101",
+          "LaunchTime": "2024-01-14T10:30:00.000Z",
+          "Tags": [
+            {
+              "Key": "Name",
+              "Value": "prod-instance"
+            },
+            {
+              "Key": "Environment",
+              "Value": "production"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

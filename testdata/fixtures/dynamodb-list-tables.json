@@ -1,0 +1,10 @@
+{
+  "TableNames": [
+    "Users",
+    "Orders",
+    "Products",
+    "Sessions",
+    "AuditLogs"
+  ],
+  "LastEvaluatedTableName": null
+}

@@ -1,0 +1,64 @@
+{
+  "Vpcs": [
+    {
+      "VpcId": "vpc-12345678",
+      "InstanceTenancy": "default",
+      "State": "available",
+      "CidrBlock": "10.0.0.0/16",
+      "DhcpOptionsId": "dopt-12345678",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "production-vpc"
+        },
+        {
+          "Key": "Environment",
+          "Value": "Production"
+        }
+      ],
+      "IsDefault": false,
+      "OwnerId": "123456789012",
+      "CidrBlockAssociationSet": [
+        {
+          "AssociationId": "vpc-cidr-assoc-12345678",
+          "CidrBlock": "10.0.0.0/16",
+          "CidrBlockState": {
+            "State": "associated"
+          }
+        }
+      ],
+      "Ipv6CidrBlockAssociationSet": [],
+      "VpcArn": "arn:aws:ec2:us-east-1:123456789012:vpc/vpc-12345678"
+    },
+    {
+      "VpcId": "vpc-87654321",
+      "InstanceTenancy": "default",
+      "State": "available",
+      "CidrBlock": "172.16.0.0/16",
+      "DhcpOptionsId": "dopt-87654321",
+      "Tags": [
+        {
+          "Key": "Name",
+          "Value": "staging-vpc"
+        },
+        {
+          "Key": "Environment",
+          "Value": "Staging"
+        }
+      ],
+      "IsDefault": false,
+      "OwnerId": "123456789012",
+      "CidrBlockAssociationSet": [
+        {
+          "AssociationId": "vpc-cidr-assoc-87654321",
+          "CidrBlock": "172.16.0.0/16",
+          "CidrBlockState": {
+            "State": "associated"
+          }
+        }
+      ],
+      "Ipv6CidrBlockAssociationSet": [],
+      "VpcArn": "arn:aws:ec2:us-east-1:123456789012:vpc/vpc-87654321"
+    }
+  ]
+}

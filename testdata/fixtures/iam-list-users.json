@@ -1,0 +1,58 @@
+{
+  "Users": [
+    {
+      "Path": "/",
+      "UserName": "test-user-1",
+      "UserId": "AIDACKCEVSQ6C2EXAMPLE",
+      "Arn": "arn:aws:iam::123456789012:user/test-user-1",
+      "CreateDate": "2023-01-15T10:30:00.000Z",
+      "PasswordLastUsed": "2023-12-01T14:30:00.000Z",
+      "Tags": [
+        {
+          "Key": "Department",
+          "Value": "Engineering"
+        },
+        {
+          "Key": "Environment",
+          "Value": "Production"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "test-user-2",
+      "UserId": "AIDACKCEVSQ6C2EXAMPLE2",
+      "Arn": "arn:aws:iam::123456789012:user/test-user-2",
+      "CreateDate": "2023-02-20T14:45:00.000Z",
+      "PasswordLastUsed": "2023-11-15T09:20:00.000Z",
+      "Tags": [
+        {
+          "Key": "Department",
+          "Value": "DevOps"
+        },
+        {
+          "Key": "Environment",
+          "Value": "Staging"
+        }
+      ]
+    },
+    {
+      "Path": "/service-accounts/",
+      "UserName": "service-account-1",
+      "UserId": "AIDACKCEVSQ6C2EXAMPLE3",
+      "Arn": "arn:aws:iam::123456789012:user/service-accounts/service-account-1",
+      "CreateDate": "2023-03-10T09:15:00.000Z",
+      "Tags": [
+        {
+          "Key": "Service",
+          "Value": "Lambda"
+        },
+        {
+          "Key": "Environment",
+          "Value": "Production"
+        }
+      ]
+    }
+  ],
+  "IsTruncated": false
+}

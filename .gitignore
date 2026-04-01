@@ -1,0 +1,9 @@
+# Binaries
+awx
+fake-aws
+bin/
+
+# Coverage
+*.out
+coverage.html
+models_coverage.html

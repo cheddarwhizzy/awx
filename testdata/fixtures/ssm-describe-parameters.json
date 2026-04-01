@@ -1,0 +1,28 @@
+{
+  "Parameters": [
+    {
+      "Name": "/app/database/url",
+      "Type": "String",
+      "Value": "postgresql://user:pass@localhost:5432/db",
+      "Description": "Database connection URL",
+      "LastModifiedDate": "2024-01-15T10:30:00.000Z",
+      "Version": 1
+    },
+    {
+      "Name": "/app/api/key",
+      "Type": "SecureString",
+      "Value": "***REDACTED***",
+      "Description": "API key for external service",
+      "LastModifiedDate": "2024-01-15T09:30:00.000Z",
+      "Version": 2
+    },
+    {
+      "Name": "/app/config/timeout",
+      "Type": "String",
+      "Value": "30",
+      "Description": "Request timeout in seconds",
+      "LastModifiedDate": "2024-01-15T08:30:00.000Z",
+      "Version": 1
+    }
+  ]
+}

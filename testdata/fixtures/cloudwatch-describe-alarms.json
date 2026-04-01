@@ -1,0 +1,77 @@
+{
+  "MetricAlarms": [
+    {
+      "AlarmName": "High-CPU-Utilization",
+      "AlarmArn": "arn:aws:cloudwatch:us-east-1:123456789012:alarm:High-CPU-Utilization",
+      "AlarmDescription": "This metric monitors ec2 cpu utilization",
+      "AlarmConfigurationUpdatedTimestamp": "2023-01-15T10:30:00.000Z",
+      "ActionsEnabled": true,
+      "OKActions": [
+        "arn:aws:sns:us-east-1:123456789012:my-sns-topic"
+      ],
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:123456789012:my-sns-topic"
+      ],
+      "InsufficientDataActions": [],
+      "StateValue": "OK",
+      "StateReason": "Threshold Crossed: 1 out of the last 1 datapoints [0.0 (15/12/23 14:30:00)] was not greater than the threshold (80.0) (minimum 1 datapoint for OK -> ALARM transition).",
+      "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2023-12-15T14:30:00.000+0000\",\"period\":300,\"recentDatapoints\":[0.0],\"threshold\":80.0}",
+      "StateUpdatedTimestamp": "2023-12-15T14:30:00.000Z",
+      "MetricName": "CPUUtilization",
+      "Namespace": "AWS/EC2",
+      "Statistic": "Average",
+      "Dimensions": [
+        {
+          "Name": "InstanceId",
+          "Value": "i-1234567890abcdef0"
+        }
+      ],
+      "Period": 300,
+      "Unit": "Percent",
+      "EvaluationPeriods": 2,
+      "DatapointsToAlarm": 2,
+      "Threshold": 80.0,
+      "ComparisonOperator": "GreaterThanThreshold",
+      "TreatMissingData": "missing",
+      "EvaluateLowSampleCountPercentile": "evaluate",
+      "Metrics": []
+    },
+    {
+      "AlarmName": "High-Memory-Utilization",
+      "AlarmArn": "arn:aws:cloudwatch:us-east-1:123456789012:alarm:High-Memory-Utilization",
+      "AlarmDescription": "This metric monitors ec2 memory utilization",
+      "AlarmConfigurationUpdatedTimestamp": "2023-02-20T14:45:00.000Z",
+      "ActionsEnabled": true,
+      "OKActions": [
+        "arn:aws:sns:us-east-1:123456789012:my-sns-topic"
+      ],
+      "AlarmActions": [
+        "arn:aws:sns:us-east-1:123456789012:my-sns-topic"
+      ],
+      "InsufficientDataActions": [],
+      "StateValue": "ALARM",
+      "StateReason": "Threshold Crossed: 2 out of the last 2 datapoints [85.2 (15/12/23 14:25:00), 87.1 (15/12/23 14:30:00)] were greater than the threshold (80.0) (minimum 2 datapoints for ALARM -> OK transition).",
+      "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2023-12-15T14:30:00.000+0000\",\"period\":300,\"recentDatapoints\":[85.2,87.1],\"threshold\":80.0}",
+      "StateUpdatedTimestamp": "2023-12-15T14:30:00.000Z",
+      "MetricName": "MemoryUtilization",
+      "Namespace": "System/Linux",
+      "Statistic": "Average",
+      "Dimensions": [
+        {
+          "Name": "InstanceId",
+          "Value": "i-1234567890abcdef0"
+        }
+      ],
+      "Period": 300,
+      "Unit": "Percent",
+      "EvaluationPeriods": 2,
+      "DatapointsToAlarm": 2,
+      "Threshold": 80.0,
+      "ComparisonOperator": "GreaterThanThreshold",
+      "TreatMissingData": "missing",
+      "EvaluateLowSampleCountPercentile": "evaluate",
+      "Metrics": []
+    }
+  ],
+  "NextToken": null
+}

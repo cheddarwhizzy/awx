@@ -1,0 +1,35 @@
+{
+  "HostedZones": [
+    {
+      "Id": "/hostedzone/Z1234567890EXAMPLE",
+      "Name": "example.com.",
+      "CallerReference": "my-hosted-zone-1",
+      "Config": {
+        "Comment": "Hosted zone for example.com",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 4,
+      "LinkedService": {
+        "ServicePrincipal": "servicediscovery.amazonaws.com",
+        "Description": "Amazon Route 53 Resolver"
+      }
+    },
+    {
+      "Id": "/hostedzone/Z0987654321EXAMPLE",
+      "Name": "internal.example.com.",
+      "CallerReference": "my-hosted-zone-2",
+      "Config": {
+        "Comment": "Internal hosted zone for example.com",
+        "PrivateZone": true
+      },
+      "ResourceRecordSetCount": 2,
+      "LinkedService": {
+        "ServicePrincipal": "servicediscovery.amazonaws.com",
+        "Description": "Amazon Route 53 Resolver"
+      }
+    }
+  ],
+  "IsTruncated": false,
+  "NextMarker": null,
+  "MaxItems": "100"
+}
